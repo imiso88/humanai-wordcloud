@@ -1,0 +1,9 @@
+{
+  "name": "humanai-wordcloud",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "ai": "^7.1.0"
+  }
+}
